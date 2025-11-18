@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neksha Edigirala - Portfolio</title>
+    <title>Badam Vaishnavi - Portfolio</title>
 
     <style>
         body {
@@ -134,9 +134,8 @@
 
 <header>
     <h1>Neksha Edigirala</h1>
-    <p><span class="highlight">Phone:</span> +91 8341573040</p>
-    <p><span class="highlight">Email:</span> edigiralaneksha@gmail.com</p>
-    <p><span class="highlight">LinkedIn:</span> linkedin.com/in/neksha-edigirala-13bab7316</p>
+    <p><span class="highlight">Phone:</span> +91 8919950801</p>
+    <p><span class="highlight">Email:</span> vaishnavibadam3706@gmail.com</p>
 </header>
 
 <section>
